@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Información técnica de salud, tecnología farmacéutica, farmacopeas, materias primas, estabilidad y fórmulas magistrales."
+    />
+    <meta name="theme-color" content="#f7fbf8" />
+    <title>PharmaSalud | Información técnica para la salud</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..700,0..1,-50..200&family=Roboto:wght,FLEX,opsz,wght@100..900,8..144,10..40&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top-app-bar">
+      <a class="brand" href="#inicio" aria-label="PharmaSalud, inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="material-symbols-rounded">science</span>
+        </span>
+        <span>Pharma<span>Salud</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#articulos">Artículos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Cambiar tema">
+          <span class="material-symbols-rounded">dark_mode</span>
+        </button>
+        <button class="icon-button menu-button" id="menu-button" type="button" aria-label="Abrir menú">
+          <span class="material-symbols-rounded">menu</span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil">
+        <a href="#inicio">Inicio</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#articulos">Artículos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="material-symbols-rounded">verified</span>
+            Información técnica confiable
+          </div>
+          <h1>
+            Ciencia farmacéutica,
+            <span>organizada para decidir mejor.</span>
+          </h1>
+          <p>
+            Consulta recursos técnicos de salud, farmacopeas internacionales,
+            materias primas, estabilidad y formulación magistral en un solo lugar.
+          </p>
+
+          <form class="search-bar" id="search-form" role="search">
+            <span class="material-symbols-rounded" aria-hidden="true">search</span>
+            <label class="sr-only" for="global-search">Buscar recursos técnicos</label>
+            <input
+              id="global-search"
+              type="search"
+              autocomplete="off"
+              placeholder="Buscar farmacopea, estabilidad, excipiente..."
+            />
+            <button type="submit" class="filled-button">
+              Buscar
+              <span class="material-symbols-rounded">arrow_forward</span>
+            </button>
+          </form>
+
+          <div class="quick-links" aria-label="Búsquedas frecuentes">
+            <span>Frecuentes:</span>
+            <button type="button" data-search="USP">USP</button>
+            <button type="button" data-search="Estabilidad">Estabilidad</button>
+            <button type="button" data-search="Formulación magistral">Formulación magistral</button>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="molecule molecule-one"></div>
+          <div class="molecule molecule-two"></div>
+          <div class="hero-card">
+            <div class="hero-card-icon">
+              <span class="material-symbols-rounded">biotech</span>
+            </div>
+            <span class="hero-card-label">Base técnica</span>
+            <strong>Información organizada</strong>
+            <div class="hero-card-stats">
+              <div>
+                <b>5</b>
+                <span>Áreas clave</span>
+              </div>
+              <div>
+                <b>24/7</b>
+                <span>Acceso digital</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-chip chip-one">
+            <span class="material-symbols-rounded">inventory_2</span>
+            Materias primas
+          </div>
+          <div class="floating-chip chip-two">
+            <span class="material-symbols-rounded">science</span>
+            Estabilidad
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Características principales">
+        <div>
+          <span class="material-symbols-rounded">language</span>
+          <span><b>Fuentes internacionales</b>Farmacopeas y organismos oficiales</span>
+        </div>
+        <div>
+          <span class="material-symbols-rounded">fact_check</span>
+          <span><b>Contenido técnico</b>Orientado a práctica profesional</span>
+        </div>
+        <div>
+          <span class="material-symbols-rounded">update</span>
+          <span><b>Información vigente</b>Recursos revisados y organizados</span>
+        </div>
+      </section>
+
+      <section class="section" id="categorias">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Explora por tema</span>
+            <h2>Encuentra la información que necesitas</h2>
+          </div>
+          <p>Accede rápidamente a áreas esenciales de tecnología farmacéutica y salud.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card category-green" href="#recursos" data-category-link="Farmacopeas">
+            <span class="category-icon"><span class="material-symbols-rounded">menu_book</span></span>
+            <span class="category-count">Internacionales</span>
+            <h3>Farmacopeas</h3>
+            <p>USP, Ph. Eur., BP, JP y otros estándares oficiales.</p>
+            <span class="card-action">Explorar <span class="material-symbols-rounded">arrow_forward</span></span>
+          </a>
+
+          <a class="category-card category-blue" href="#recursos" data-category-link="Materia prima">
+            <span class="category-icon"><span class="material-symbols-rounded">inventory_2</span></span>
+            <span class="category-count">Especificaciones</span>
+            <h3>Materia prima</h3>
+            <p>Calidad, proveedores, documentación y controles técnicos.</p>
+            <span class="card-action">Explorar <span class="material-symbols-rounded">arrow_forward</span></span>
+          </a>
+
+          <a class="category-card category-amber" href="#recursos" data-category-link="Estabilidad">
+            <span class="category-icon"><span class="material-symbols-rounded">timer</span></span>
+            <span class="category-count">Estudios y guías</span>
+            <h3>Estabilidad</h3>
+            <p>Protocolos, condiciones de almacenamiento y vida útil.</p>
+            <span class="card-action">Explorar <span class="material-symbols-rounded">arrow_forward</span></span>
+          </a>
+
+          <a class="category-card category-purple" href="#recursos" data-category-link="Fórmulas magistrales">
+            <span class="category-icon"><span class="material-symbols-rounded">prescriptions</span></span>
+            <span class="category-count">Preparaciones</span>
+            <h3>Fórmulas magistrales</h3>
+            <p>Metodología, formulación, conservación y control.</p>
+            <span class="card-action">Explorar <span class="material-symbols-rounded">arrow_forward</span></span>
+          </a>
+
+          <a class="category-card category-coral" href="#articulos" data-category-link="Artículos">
+            <span class="category-icon"><span class="material-symbols-rounded">article</span></span>
+            <span class="category-count">Investigación</span>
+            <h3>Artículos científicos</h3>
+            <p>Lecturas seleccionadas sobre innovación y práctica clínica.</p>
+            <span class="card-action">Explorar <span class="material-symbols-rounded">arrow_forward</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section resources-section" id="recursos">
+        <div class="section-heading resources-heading">
+          <div>
+            <span class="section-kicker">Biblioteca técnica</span>
+            <h2>Recursos destacados</h2>
+          </div>
+          <a class="text-button" href="#recursos" id="clear-filters">
+            Ver todos <span class="material-symbols-rounded">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="filter-row" id="filter-row" aria-label="Filtrar recursos">
+          <button class="filter-chip active" type="button" data-filter="Todos">Todos</button>
+          <button class="filter-chip" type="button" data-filter="Farmacopeas">Farmacopeas</button>
+          <button class="filter-chip" type="button" data-filter="Materia prima">Materia prima</button>
+          <button class="filter-chip" type="button" data-filter="Estabilidad">Estabilidad</button>
+          <button class="filter-chip" type="button" data-filter="Fórmulas magistrales">Fórmulas magistrales</button>
+          <button class="filter-chip" type="button" data-filter="Artículos">Artículos</button>
+        </div>
+
+        <div class="resource-grid" id="resource-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="material-symbols-rounded">search_off</span>
+          <h3>No encontramos resultados</h3>
+          <p>Prueba con otro término o cambia el filtro seleccionado.</p>
+        </div>
+      </section>
+
+      <section class="section article-section" id="articulos">
+        <div class="article-panel">
+          <div class="article-copy">
+            <span class="section-kicker light">Lectura recomendada</span>
+            <h2>La calidad empieza antes de fabricar</h2>
+            <p>
+              Comprender la trazabilidad y el control de materias primas permite
+              construir procesos farmacéuticos más seguros y reproducibles.
+            </p>
+            <a class="tonal-button" href="#recursos" data-category-link="Materia prima">
+              Consultar recursos
+              <span class="material-symbols-rounded">arrow_forward</span>
+            </a>
+          </div>
+          <div class="article-metric" aria-hidden="true">
+            <span class="material-symbols-rounded">verified_user</span>
+            <strong>Calidad</strong>
+            <small>desde el origen</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto">
+        <div>
+          <span class="section-kicker">¿Necesitas orientación?</span>
+          <h2>Construyamos una biblioteca útil para tu práctica</h2>
+          <p>
+            Sugiere temas, fuentes o recursos que deberían formar parte de esta
+            plataforma de información técnica.
+          </p>
+        </div>
+        <a class="filled-button" href="mailto:hola@pharmasalud.example">
+          Proponer un recurso
+          <span class="material-symbols-rounded">mail</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="material-symbols-rounded">science</span>
+        </span>
+        <span>Pharma<span>Salud</span></span>
+      </a>
+      <p>Información técnica para profesionales del área de la salud.</p>
+      <div class="footer-links">
+        <a href="#recursos">Recursos</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <small>© <span id="year"></span> PharmaSalud. Uso informativo; verificar siempre la fuente oficial.</small>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <span class="material-symbols-rounded">info</span>
+      <span id="toast-message"></span>
+    </div>
+
+    <script src="./supabase-config.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
